@@ -125,8 +125,9 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 </p>
 
 <!-- Top Languages & Activity Graph -->
+<!-- Active Contribution Graph -->
 <p>
-  <img src="https://ghchart.rshah.org/f73859/srihar12" width="95%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srihar12&bg_color=0D1117&color=F73859&line=F73859&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
 </p>
 
 <p>
@@ -155,10 +156,3 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 </a>
 
 <br/><br/>
-
-### 🚀 Let's Build the Future — One Pipeline & Pixel at a Time
-
-<!-- Active Profile View Counter -->
-<img src="https://visitor-badge.laobi.icu/badge?page_id=srihar12.srihar12&left_color=161b22&right_color=f73859&left_text=Profile%20Views" alt="Profile Views" />
-
-</div>
