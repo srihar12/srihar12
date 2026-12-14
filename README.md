@@ -64,7 +64,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
     </td>
     <td width="33%" align="center" valign="top">
       <h4>💸 Expense Tracker</h4>
-      <img src="https://placehold.co/400x220/161b22/3fb950?text=Expense+Tracker+App" width="100%" alt="Expense Tracker" />
+      <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=500&h=280&q=80" width="100%" alt="Expense Tracker" />
       <p><sub>Full-stack personal finance platform with auth, optimized SQL queries & visual analytics.</sub></p>
       <p><b>React • Spring Boot • PostgreSQL</b></p>
       <a href="https://expense-tracker-1-dnmt.onrender.com/">🌐 View Repository</a>
