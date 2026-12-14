@@ -141,7 +141,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+<a href="https://www.linkedin.com/in/m-sri-harini-7505a1292?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:231401106@rajalakshmi.edu.in">
@@ -150,7 +150,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 <a href="https://github.com/srihar12" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME" target="_blank">
+<a href="https://leetcode.com/u/1612/" target="_blank">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
 </a>
 
