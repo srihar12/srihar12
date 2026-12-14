@@ -4,7 +4,7 @@
 
 <!-- Dynamic Typing SVG (Active & Responsive) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F73859¢er=true&vCenter=true&width=600&lines=Full+Stack+Developer+%7C+Data+Engineer;Java+%26+Spring+Boot+Architect;AI%2FML+%26+Data+Analytics+Enthusiast;Building+Scalable+%26+Data-Driven+Solutions" alt="Typing SVG" />
+  
 </a>
 
 <br/>
