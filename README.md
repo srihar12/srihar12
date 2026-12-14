@@ -67,7 +67,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
       <img src="https://placehold.co/400x220/161b22/3fb950?text=Expense+Tracker+App" width="100%" alt="Expense Tracker" />
       <p><sub>Full-stack personal finance platform with auth, optimized SQL queries & visual analytics.</sub></p>
       <p><b>React • Spring Boot • PostgreSQL</b></p>
-      <a href="https://github.com/srihar12">🌐 View Repository</a>
+      <a href="https://expense-tracker-1-dnmt.onrender.com/">🌐 View Repository</a>
     </td>
   </tr>
 </table>
