@@ -115,7 +115,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 
 <!-- Active GitHub Trophies -->
 <p>
-  <img src="https://github-profile-trophy.vercel.app/?username=srihar12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" width="90%" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=srihar12&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6" width="95%" alt="GitHub Trophies" />
 </p>
 
 <!-- Active GitHub Streak Stats -->
@@ -126,7 +126,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 
 <!-- Top Languages & Activity Graph -->
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srihar12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="45%" alt="Top Languages" />
+  <img src="https://ghchart.rshah.org/f73859/srihar12" width="95%" alt="Contribution Graph" />
 </p>
 
 <p>
@@ -158,7 +158,7 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 
 ### 🚀 Let's Build the Future — One Pipeline & Pixel at a Time
 
-<!-- Profile View Counter -->
-<img src="https://komarev.com/ghpvc/?username=srihar12&label=Profile%20Views&color=f73859&style=flat-square" alt="Profile Views" />
+<!-- Active Profile View Counter -->
+<img src="https://visitor-badge.laobi.icu/badge?page_id=srihar12.srihar12&left_color=161b22&right_color=f73859&left_text=Profile%20Views" alt="Profile Views" />
 
 </div>
