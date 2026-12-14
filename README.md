@@ -125,14 +125,6 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
 </p>
 
 <!-- Top Languages & Activity Graph -->
-<!-- Active Contribution Graph -->
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srihar12&bg_color=0D1117&color=F73859&line=F73859&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srihar12&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" alt="Contribution Graph" />
-</p>
 
 </div>
 
