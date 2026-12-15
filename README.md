@@ -56,12 +56,11 @@ A results-driven **Full Stack Developer** and **Data Engineer** (B.Tech CSBS at 
       <a href="https://github.com/srihar12">🌐 View Repository</a>
     </td>
   <td width="33%" align="center" valign="top">
-      <h4>💄 Beauty Parlour</h4>
-      <img src="https://placehold.co/400x220/161b22/f73859.png?text=Sri+Harini+Beauty+Parlour" width="100%" alt=" Beauty Parlour" />
+      <h4>💄 Sri Harini Beauty Parlour</h4>
+      <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fgo-guardian-iota.vercel.app?w=400&h=220" width="100%" alt="Sri Harini Beauty Parlour" />
       <p><sub>Full-stack Salon Booking Platform with Admin Dashboard & Razorpay Online Payments.</sub></p>
       <p><b>React • Node.js • Express • MongoDB • Razorpay</b></p>
-      <a href="https://go-guardian-iota.vercel.app">🌐 User Panel</a> • <a href="https://go-guardian-admin.vercel.app">🛠️ Admin Panel</a> •
-    <a href="https://github.com/srihar12">📂 GitHub</a>
+      <a href="https://go-guardian-iota.vercel.app">🌐 User Panel</a> • <a href="https://go-guardian-admin.vercel.app">🛠️ Admin Panel</a> • <a href="https://github.com/srihar12">📂 GitHub</a>
     </td>
     <td width="33%" align="center" valign="top">
       <h4>💸 Expense Tracker</h4>
